@@ -1,0 +1,92 @@
+name: Weekly examples
+
+on:
+  schedule:
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate bank
+        run: python3 scripts/validate_bank.py
+      - name: Rotate held-out examples
+        id: rotate
+        continue-on-error: true
+        run: python3 scripts/rotate_weekly.py
+      - name: Check remaining held-out pool
+        id: pool
+        if: steps.rotate.outcome == 'success'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          remaining = json.loads(Path("data/this-week.json").read_text())["held_out_remaining"]
+          print(f"remaining={remaining}")
+          Path("pool_low.txt").write_text("true" if remaining < 14 else "false")
+          PY
+          echo "low=$(cat pool_low.txt)" >> "$GITHUB_OUTPUT"
+      - name: Open issue if pool is low
+        if: steps.rotate.outcome == 'failure' || steps.pool.outputs.low == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          title = "Held-out example pool is running low"
+          existing = subprocess.check_output(
+              ["gh", "issue", "list", "--state", "open", "--search", title, "--json", "title"],
+              text=True,
+          )
+          titles = [row["title"] for row in json.loads(existing)]
+          if title in titles:
+              print("issue already open")
+              sys.exit(0)
+          body = (
+              "The weekly rotation could not fill a batch of 7, or the remaining "
+              "held-out pool is below the low-water mark.\n\n"
+              "Please add new fictional examples using CONTRIBUTING.md. "
+              "New items should use split held_out.\n"
+          )
+          subprocess.check_call(["gh", "issue", "create", "--title", title, "--body", body])
+          PY
+      - name: Stop if a full batch could not be moved
+        if: steps.rotate.outcome == 'failure'
+        run: |
+          echo "Rotation failed safely; see the issue asking for more examples."
+          exit 1
+      - name: Commit rotation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bank.json data/this-week.json CHANGELOG.md
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "chore: rotate weekly fictional examples"
+            git push
+          fi
+      - name: Assemble site
+        run: |
+          python3 scripts/sync_site_data.py
+          python3 scripts/prepare_pages.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

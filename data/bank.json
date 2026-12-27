@@ -1,0 +1,2757 @@
+{
+  "version": "1.0.0",
+  "license": "MIT",
+  "notes": "All items are clearly fictional. Invented towns, products, and clubs only. Held-out items are reserved for weekly rotation and unseen practice.",
+  "items": [
+    {
+      "id": "md-001",
+      "text": "PANIC IN MILLBROOK: Glowbean shortage will empty every shelf by Friday",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "PANIC",
+        "empty every shelf"
+      ],
+      "explanation": "The all-caps PANIC and the claim that every shelf will empty turn a local supply hiccup into a crisis. No numbers, timeline evidence, or named source appear.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-002",
+      "text": "If you drink Harborloaf tea this week you are gambling with your life. Wake up before it is too late!!!",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "gambling with your life",
+        "too late"
+      ],
+      "explanation": "Life-or-death language and a deadline of 'too late' push fear. The post never says what the risk is or who measured it.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-003",
+      "text": "TERROR AT THE FERRY: Coppervale crossing branded a death trap after one delayed sailing",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "TERROR",
+        "death trap"
+      ],
+      "explanation": "TERROR and death trap recast a delay as mortal danger. One delayed sailing is not evidence of a trap.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-004",
+      "text": "They are hiding the truth about Nimbus Buds. Your hearing will be gone in a month. Share before they delete this.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "hiding the truth",
+        "gone in a month",
+        "before they delete"
+      ],
+      "explanation": "A hidden-truth claim, a sudden-harm deadline, and a delete threat are classic fear hooks. No study or measurement is cited.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-005",
+      "text": "Larkspur parents warned: schoolyard moss could trigger a wave of mystery illness",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "warned",
+        "wave of mystery illness"
+      ],
+      "explanation": "Warned plus mystery illness invites dread without naming a pathogen, a case count, or a clinic report.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-006",
+      "text": "Don't walk Pinewick Bridge after dusk. People who did never posted again. I'm just saying.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "never posted again",
+        "I'm just saying"
+      ],
+      "explanation": "The post implies disappearances, then hides behind 'I'm just saying' so the fear lands without a checkable claim.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-007",
+      "text": "Redwick market 'one bad crate away' from collapse, vendor whispers",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "one bad crate away",
+        "collapse"
+      ],
+      "explanation": "Collapse language and an anonymous whisper inflate a quality complaint into an existential threat.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-008",
+      "text": "Glassmere tap water tastes metallic. That's how it starts. Stock bottles now.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "That's how it starts",
+        "Stock bottles now"
+      ],
+      "explanation": "A taste complaint is treated as the first step of a disaster, then the reader is told to stockpile. No test result is given.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-009",
+      "text": "Quiet advisory on Thornwick pollen counts recast as 'air emergency' in forwarded clip",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "air emergency"
+      ],
+      "explanation": "A routine pollen advisory is relabeled an emergency. The mismatch between the original notice and the new label is the cue.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-010",
+      "text": "Amberlyn lantern festival crowd numbers look normal. That's exactly when they say it's safe. Stay home.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "exactly when they say it's safe",
+        "Stay home"
+      ],
+      "explanation": "Normal conditions are treated as proof of a cover-up. The instruction to stay home rests on suspicion, not a hazard report.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-011",
+      "text": "Nettleford bakery fire drill described as 'inferno rehearsal' in viral recap",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "inferno rehearsal"
+      ],
+      "explanation": "A scheduled drill is renamed with disaster imagery. The word inferno does the emotional work.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-012",
+      "text": "Quillhaven library app update will lock you out forever if you tap Allow. Don't.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "lock you out forever"
+      ],
+      "explanation": "Forever is an unbounded threat. App permissions can be reversed; the post offers no screenshot of a lockout.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-013",
+      "text": "Mossbarrow fog season framed as 'suffocation watch' by overnight newsletter",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "suffocation watch"
+      ],
+      "explanation": "Seasonal fog is given a medical-emergency label. The new name is scarier than the weather note it replaced.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-014",
+      "text": "If Cinderlane buses run late twice, the whole route is being shut to punish riders. Count the days.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "shut to punish",
+        "Count the days"
+      ],
+      "explanation": "Two delays become a punishment plot. The reader is told to keep a fearful tally instead of checking the transit notice.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-015",
+      "text": "Pebblewick clinic wait times called 'silent collapse' despite unchanged staffing sheet",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "silent collapse"
+      ],
+      "explanation": "Silent collapse implies a hidden disaster. The staffing sheet mentioned in the same headline undercuts that leap.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-016",
+      "text": "Glowbean syrup recall rumor: one itchy comment means the batch is poison. Dump yours tonight.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "the batch is poison",
+        "Dump yours tonight"
+      ],
+      "explanation": "A single comment is treated as proof of poison, then the reader is rushed to act tonight.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-017",
+      "text": "Harborfen kite festival wind gusts billed as 'sky hazard lockdown'",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "sky hazard lockdown"
+      ],
+      "explanation": "Ordinary gusts are packaged as a lockdown. The compound scare label is the tell.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-018",
+      "text": "Coppervale night market lights flickered. Flicker, then blackout, then worse. You know the pattern.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "then worse",
+        "You know the pattern"
+      ],
+      "explanation": "A flicker is chained to unnamed worse outcomes. 'You know the pattern' asks the reader to supply the fear.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-019",
+      "text": "Larkspur pond algae photo posted with caption 'town water is dying'",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "town water is dying"
+      ],
+      "explanation": "A pond photo is stretched into a claim that town water is dying. The caption does more work than the picture.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-020",
+      "text": "Nimbus Buds firmware note uses the word 'patch'. Patches mean something broke. Something broke means danger.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "Something broke means danger"
+      ],
+      "explanation": "A routine software word is chained into danger. The chain skips every actual risk detail.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-021",
+      "text": "Pinewick orchard frost warning rewritten as 'harvest wipeout imminent'",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "wipeout imminent"
+      ],
+      "explanation": "A frost warning is upgraded to imminent wipeout. Imminent adds urgency the original warning may not support.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-022",
+      "text": "Redwick tram bell rang twice. Two rings is the old crash code. Stay off the rails.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "crash code",
+        "Stay off the rails"
+      ],
+      "explanation": "An invented code turns a bell into a crash warning. No timetable or operator notice is cited.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-023",
+      "text": "Glassmere choir rehearsal cough recap: 'outbreak clock is ticking'",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "outbreak clock is ticking"
+      ],
+      "explanation": "A cough at rehearsal becomes a ticking outbreak clock. The metaphor supplies fear the facts do not.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-024",
+      "text": "Thornwick bakery queue is long. Long queues mean shortage. Shortage means hoard. Start tonight.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "Shortage means hoard",
+        "Start tonight"
+      ],
+      "explanation": "A long queue is chained to hoarding orders. Each step is asserted, none is shown.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-025",
+      "text": "Millbrook potholes blamed entirely on the Night Gardeners, council note says",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "blamed entirely",
+        "Night Gardeners"
+      ],
+      "explanation": "Entirely pins a shared road problem on one named club. Scapegoating skips other causes such as weather, budget, or traffic.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-026",
+      "text": "If the Harborfen ferry is late, it is the Chess Circle's fault. They distract the crew. Everyone knows.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "Chess Circle's fault",
+        "Everyone knows"
+      ],
+      "explanation": "A hobby group is blamed for a ferry delay, and 'everyone knows' replaces evidence.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-027",
+      "text": "Coppervale bakery slump laid at the feet of visiting kite makers",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "laid at the feet",
+        "visiting kite makers"
+      ],
+      "explanation": "A sales slump is hung on visitors. The phrase laid at the feet is blame without a sales breakdown.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-028",
+      "text": "Larkspur wifi died again. Obviously the library volunteers unplugged it to look busy.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "Obviously",
+        "library volunteers"
+      ],
+      "explanation": "Obviously plus a named volunteer group turns an outage into a character story. No log is shown.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-029",
+      "text": "Pinewick frost damage 'starts and ends' with the weekend birdwatchers, mayor draft claims",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "starts and ends",
+        "birdwatchers"
+      ],
+      "explanation": "Starts and ends claims a single cause for weather damage. Birdwatchers cannot produce frost.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-030",
+      "text": "Redwick lost the pottery prize because the cycling league hogged the hall. Case closed.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "because the cycling league",
+        "Case closed"
+      ],
+      "explanation": "A contest loss is closed on one rival group. Case closed shuts down other explanations.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-031",
+      "text": "Glassmere choir pitch problems traced solely to the lantern makers' workshop noise",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "solely",
+        "lantern makers"
+      ],
+      "explanation": "Solely is the scapegoat word. Pitch problems have many causes; the headline allows only one.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-032",
+      "text": "Thornwick bus ran hot. Don't look at the depot. Look at the tea club. They wanted this.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "Don't look at the depot",
+        "They wanted this"
+      ],
+      "explanation": "The reader is steered away from the operator and toward a club, plus a motive claim with no evidence.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-033",
+      "text": "Amberlyn picnic rainout pinned on the junior astronomers for 'tempting the sky'",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "pinned on",
+        "junior astronomers"
+      ],
+      "explanation": "Weather is pinned on a youth club with a magical motive. That is blame without a mechanism.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-034",
+      "text": "Nettleford printer jam? The stamp collectors did it. They always do.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "stamp collectors did it",
+        "They always do"
+      ],
+      "explanation": "A jam is assigned to a hobby group, then generalized with always. No incident report appears.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-035",
+      "text": "Quillhaven fountain clog attributed only to the morning sketch club",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "only",
+        "morning sketch club"
+      ],
+      "explanation": "Only narrows a clog to one club. Fountains clog for many reasons.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-036",
+      "text": "Mossbarrow lost power for an hour. Thank the night bakers. They drain the grid on purpose.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "Thank the night bakers",
+        "on purpose"
+      ],
+      "explanation": "A short outage is gifted to bakers, plus an intent claim. Intent needs evidence the post never gives.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-037",
+      "text": "Cinderlane timetable errors 'begin with' the ferry poets, audit summary insists",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "begin with",
+        "ferry poets"
+      ],
+      "explanation": "Begin with can sound careful, but the summary still names one cultural group as the origin of a scheduling fault.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-038",
+      "text": "Pebblewick garden soil is dry. The kite kids walked on it. End of mystery.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "kite kids",
+        "End of mystery"
+      ],
+      "explanation": "Dry soil has weather and watering causes. End of mystery shuts the question on one group.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-039",
+      "text": "Millbrook lost-and-found backlog blamed on the chess night regulars",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "blamed on",
+        "chess night regulars"
+      ],
+      "explanation": "A backlog is blamed on people who happen to meet nearby. Proximity is not cause.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-040",
+      "text": "Harborfen mural faded. The choir stood too close. Don't ask about the cheap paint.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "choir stood too close",
+        "Don't ask about the cheap paint"
+      ],
+      "explanation": "The reader is told not to ask about paint quality and to blame a choir instead.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-041",
+      "text": "Coppervale quiz night scoring errors hung on the visiting bakers",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "hung on",
+        "visiting bakers"
+      ],
+      "explanation": "Hung on is blame language. Visiting bakers are an easy out-group for a scoring mistake.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-042",
+      "text": "Larkspur park gate stuck. Garden circle again. Write it on the board.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "Garden circle again"
+      ],
+      "explanation": "Again assumes a pattern and a culprit before anyone inspects the hinge.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-043",
+      "text": "Pinewick lost dog posters 'all trace back' to the tram enthusiasts",
+      "format": "headline",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "all trace back",
+        "tram enthusiasts"
+      ],
+      "explanation": "All trace back claims a complete chain from posters to one club. The chain is asserted, not shown.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-044",
+      "text": "Redwick soup ran out. If you need a villain, the pottery guild skipped lunch and took seconds. That's the story.",
+      "format": "post",
+      "techniques": [
+        "scapegoating"
+      ],
+      "cues": [
+        "need a villain",
+        "That's the story"
+      ],
+      "explanation": "Need a villain admits the search is for blame, not cause. That's the story freezes one version.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-045",
+      "text": "Millbrook ferry plan: raise fares or cancel the route, clerk memo frames",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "raise fares or cancel"
+      ],
+      "explanation": "Two options are presented as the whole menu. Schedules, subsidies, and smaller cuts are left out.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-046",
+      "text": "Either you boycott Glowbean forever or you don't care about Harborfen. Pick.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "Either you boycott",
+        "or you don't care",
+        "Pick"
+      ],
+      "explanation": "Care is reduced to a permanent boycott. People can ask questions, wait for tests, or choose other drinks.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-047",
+      "text": "Coppervale hall repair: rebuild at once or abandon the site, trustee flyer says",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "rebuild at once or abandon"
+      ],
+      "explanation": "At once or abandon skips patching, phased repair, and shared use.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-048",
+      "text": "You're either with the Larkspur night market or you're against the town. No middle.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "either with",
+        "or you're against",
+        "No middle"
+      ],
+      "explanation": "No middle erases mixed views, such as liking the market and wanting quieter hours.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-049",
+      "text": "Pinewick trail rule drafted as 'open to all bikes or closed to every wheel'",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "open to all bikes or closed"
+      ],
+      "explanation": "The draft treats access as all-or-nothing. Time windows and one-way rules are missing options.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-050",
+      "text": "Love Nimbus Buds or admit you hate music. Those are the lanes.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "Love Nimbus Buds or admit",
+        "Those are the lanes"
+      ],
+      "explanation": "Product loyalty is tied to loving music. Many listeners simply prefer other gear.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-051",
+      "text": "Redwick quiz league vote: keep sudden death or scrap the league",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "keep sudden death or scrap"
+      ],
+      "explanation": "A rule tweak is framed as keep-or-destroy. Other scoring systems exist.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-052",
+      "text": "If Glassmere keeps paper tickets, it is stuck in the past. If it drops them, elders are erased. Choose a side.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "stuck in the past",
+        "elders are erased",
+        "Choose a side"
+      ],
+      "explanation": "Both poles are moralized so a mixed ticket system looks impossible. Choose a side forbids a hybrid.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-053",
+      "text": "Thornwick bakery hours: dawn opening or no bread, owner letter claims",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "dawn opening or no bread"
+      ],
+      "explanation": "Dawn or nothing hides midday baking, preorders, and shared ovens.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-054",
+      "text": "Support the Amberlyn lantern tax or the festival dies this year. That's the math.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "or the festival dies",
+        "That's the math"
+      ],
+      "explanation": "That's the math pretends only two outcomes exist. Donations, shorter nights, and shared costs are other math.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-055",
+      "text": "Nettleford pool debate reduced to 'heat it daily or fill it in'",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "heat it daily or fill it in"
+      ],
+      "explanation": "Daily heat or fill-in skips seasonal hours, covers, and shared heating.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-056",
+      "text": "Either Quillhaven plants only ferns or the park is a failure. Simple.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "only ferns or the park is a failure",
+        "Simple"
+      ],
+      "explanation": "Simple hides mixed planting. Failure is defined so narrowly that any other plant looks like defeat.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-057",
+      "text": "Mossbarrow archive plan: digitize everything this month or lose the papers",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "everything this month or lose"
+      ],
+      "explanation": "A month-long all-or-nothing plan ignores staged scanning and conservation.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-058",
+      "text": "Cinderlane riders: unlimited night service or admit the town doesn't matter.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "unlimited night service or admit"
+      ],
+      "explanation": "Town worth is tied to unlimited service. Limited night runs are a real third option.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-059",
+      "text": "Pebblewick chess clocks: keep the old wood or throw the set away",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "keep the old wood or throw"
+      ],
+      "explanation": "Keep or throw skips repair, spare parts, and mixed sets.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-060",
+      "text": "If you question the Harborloaf recipe you want the bakery gone. If you defend it you refuse every test. Well?",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "want the bakery gone",
+        "refuse every test",
+        "Well?"
+      ],
+      "explanation": "Both answers are traps. A person can like the recipe and still ask for a taste test.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-061",
+      "text": "Millbrook mural vote cast as 'paint it gold or whitewash the wall'",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "paint it gold or whitewash"
+      ],
+      "explanation": "Gold or whitewash erases leaving the mural, restoring it, or adding a plaque.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-062",
+      "text": "You're a Coppervale local only if you hate the new tram bell. Otherwise you're a visitor.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "only if you hate",
+        "Otherwise you're a visitor"
+      ],
+      "explanation": "Belonging is gated on one opinion. Locals can disagree about a bell.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-063",
+      "text": "Larkspur seed swap rules: ban packets or ban the swap",
+      "format": "headline",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "ban packets or ban the swap"
+      ],
+      "explanation": "Two bans are offered as the only rules. Labeling and a trial table are missing.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-064",
+      "text": "Pinewick fog plan is simple: cancel school or pretend the road is clear.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy"
+      ],
+      "cues": [
+        "cancel school or pretend"
+      ],
+      "explanation": "Simple hides delayed start, escorted buses, and indoor days.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-065",
+      "text": "Millbrook clerk said 'the bridge is fine' — clip cuts the next sentence about the weight limit",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "the bridge is fine",
+        "clip cuts"
+      ],
+      "explanation": "A clipped quote drops the weight-limit sentence that changes the meaning. The cut is the manipulation.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-066",
+      "text": "Harborfen baker: 'I would never sell rye.' Screenshot omits 'on Tuesdays, when the mill is shut.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "I would never sell rye",
+        "Screenshot omits"
+      ],
+      "explanation": "The screenshot keeps a never and drops the Tuesday condition. Context was the whole point.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-067",
+      "text": "Coppervale coach: 'We lost on purpose' headline skips the joke about a charity forfeit",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "We lost on purpose",
+        "skips the joke"
+      ],
+      "explanation": "A charity joke is printed as a confession. The skipped setup is the missing context.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-068",
+      "text": "Larkspur librarian wrote 'throw the old maps out.' Thread crops the line 'after we scan them.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "throw the old maps out",
+        "crops the line"
+      ],
+      "explanation": "Throw out sounds like destruction until the scan step is restored.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-069",
+      "text": "Pinewick nurse note 'patients waited' goes viral without the 'four minutes' figure beside it",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "patients waited",
+        "without the"
+      ],
+      "explanation": "Waited sounds alarming until the four-minute figure is restored. The missing number is the stripped context.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-070",
+      "text": "Redwick poster: 'Free soup is over.' Crop hides 'for today; back at 6.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "Free soup is over",
+        "Crop hides"
+      ],
+      "explanation": "Over sounds permanent. The crop removes the same-day restart.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-071",
+      "text": "Glassmere mayor: 'I regret the lantern vote' quote drops 'because the hall was double-booked'",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "I regret the lantern vote",
+        "drops"
+      ],
+      "explanation": "Regret is left hanging so it sounds like a policy reversal. The booking reason is cut.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-072",
+      "text": "Thornwick chart shows a spike. Axis starts at 98, not 0, and the caption says 'collapse in trust.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "Axis starts at 98",
+        "collapse in trust"
+      ],
+      "explanation": "A truncated axis plus a loaded caption turns a small move into a collapse. The missing baseline is context.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-073",
+      "text": "Amberlyn flyer quotes 'cancel the picnic' and leaves off 'if thunder is heard'",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "cancel the picnic",
+        "leaves off"
+      ],
+      "explanation": "A weather condition is stripped, so a contingency looks like a firm cancellation.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-074",
+      "text": "Nettleford coach text 'don't come Saturday' is shared without 'the pitch is flooded.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "don't come Saturday",
+        "without"
+      ],
+      "explanation": "Don't come sounds like a ban. The flood reason changes a safety note into a social snub if omitted.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-075",
+      "text": "Quillhaven review: 'inedible' pulled from a line about a burnt test batch, not the menu loaf",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "inedible",
+        "pulled from"
+      ],
+      "explanation": "A word from a test-batch note is pasted onto the menu loaf. The source line is the missing context.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-076",
+      "text": "Mossbarrow sign photo shows 'CLOSED' only. The hours board under it is out of frame.",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "CLOSED",
+        "out of frame"
+      ],
+      "explanation": "A crop of CLOSED hides the hours board. Framing is a way to strip context.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-077",
+      "text": "Cinderlane report 'ridership fell' omits that the counter was offline for two weeks",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "ridership fell",
+        "omits"
+      ],
+      "explanation": "A fall can be a broken counter. Omitting the outage lets a data gap look like a trend.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-078",
+      "text": "Pebblewick minutes: 'we declined the grant.' Clip drops 'because the match funds were not ready.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "we declined the grant",
+        "Clip drops"
+      ],
+      "explanation": "Declined sounds like rejection of the project. The match-fund reason is the missing context.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-079",
+      "text": "Millbrook recipe blog 'salt is optional' headline ignores the next line: 'for the garnish only'",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "salt is optional",
+        "ignores the next line"
+      ],
+      "explanation": "Optional salt is true for garnish and false for the dough. The next line was the context.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-080",
+      "text": "Harborfen audio: 'I never said the well was safe.' The prior question about last year's test is cut.",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "I never said the well was safe",
+        "is cut"
+      ],
+      "explanation": "Never said can be technically true and still misleading if the surrounding question is removed.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-081",
+      "text": "Coppervale photo of an empty shelf runs with 'shortage' though the restock cart is cropped out",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "empty shelf",
+        "cropped out"
+      ],
+      "explanation": "An empty shelf photo can be a moment before restock. Cropping the cart removes that context.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-082",
+      "text": "Larkspur email subject 'Meeting cancelled' is forwarded; the body line 'moved to Room B' is not.",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "Meeting cancelled",
+        "is not"
+      ],
+      "explanation": "Cancelled is only half the message. Room B is the missing context.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-083",
+      "text": "Pinewick scoreboard '0 wins' story skips that the season starts next week",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "0 wins",
+        "skips"
+      ],
+      "explanation": "Zero wins before a season starts is not a collapse. The calendar is the context.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-084",
+      "text": "Redwick memo 'budget frozen' is quoted without 'until the audit closes on Friday.'",
+      "format": "post",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "budget frozen",
+        "without"
+      ],
+      "explanation": "Frozen sounds indefinite. Friday is the missing time bound.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-085",
+      "text": "Forty 'local' Glowbean rave posts share the same timestamp and typo",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "same timestamp and typo"
+      ],
+      "explanation": "Identical timing and the same typo suggest one script, not forty independent fans.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-086",
+      "text": "I love Nimbus Buds!!! (posted by 22 accounts created this morning, same avatar crop)",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "22 accounts created this morning",
+        "same avatar crop"
+      ],
+      "explanation": "Brand-new accounts with the same avatar crop are a coordination cue, not a grassroots chorus.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-087",
+      "text": "Harborloaf 'neighbors' campaign traces to one scheduler and recycled street names",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "one scheduler",
+        "recycled street names"
+      ],
+      "explanation": "A neighbors campaign that shares a scheduler and recycled streets is staged local support.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-088",
+      "text": "Everyone in Coppervale is switching to Puddlewick. Proof: this thread of copy-paste replies.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "Everyone in Coppervale",
+        "copy-paste replies"
+      ],
+      "explanation": "Everyone is claimed from copy-paste replies. Volume without independent wording is amplification.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-089",
+      "text": "Larkspur petition numbers jump overnight; signers list repeats the same three bios",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "jump overnight",
+        "same three bios"
+      ],
+      "explanation": "An overnight jump plus repeated bios is a coordination pattern, not a slow local signup.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-090",
+      "text": "Not a bot, just a Pinewick parent — said in identical wording by nine new profiles.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "Not a bot",
+        "identical wording",
+        "nine new profiles"
+      ],
+      "explanation": "The denial plus identical wording across new profiles is the astroturf tell.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-091",
+      "text": "Redwick cafe 'word of mouth' ads all buy the same 8:02 slot",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "word of mouth",
+        "same 8:02 slot"
+      ],
+      "explanation": "Word of mouth that buys the same ad slot is paid coordination wearing a casual label.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-092",
+      "text": "Glassmere choir is 'under attack' — 30 quote-posts appear in four minutes from accounts that never posted before.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "30 quote-posts",
+        "four minutes",
+        "never posted before"
+      ],
+      "explanation": "A burst of first-time accounts in four minutes is coordinated amplification.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-093",
+      "text": "Thornwick tea poll flooded by ballots from one device fingerprint",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "flooded",
+        "one device fingerprint"
+      ],
+      "explanation": "Many ballots from one device are not many people. Flooded names the tactic.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-094",
+      "text": "Amberlyn lantern vote is 'the people's choice' according to a hashtag that started in a private promo sheet.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "the people's choice",
+        "private promo sheet"
+      ],
+      "explanation": "A people's-choice claim that starts in a promo sheet is staged consensus.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-095",
+      "text": "Nettleford app reviews arrive in a 90-second burst, all five stars, all 'life changing'",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "90-second burst",
+        "all five stars"
+      ],
+      "explanation": "A timed burst of identical praise is unlike ordinary reviews.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-096",
+      "text": "Quillhaven forum 'regulars' welcome the new fee — twelve intros, zero prior posts.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "regulars",
+        "zero prior posts"
+      ],
+      "explanation": "Regulars with zero prior posts are not regulars. The label hides a fresh chorus.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-097",
+      "text": "Mossbarrow rumor spreads through accounts that follow only each other",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "follow only each other"
+      ],
+      "explanation": "A closed follow ring can inflate a rumor without outside readers. The ring is the cue.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-098",
+      "text": "Cinderlane riders 'demand' a mascot. Demand posts share one Canva template and one typo: 'mascott'.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "share one Canva template",
+        "mascott"
+      ],
+      "explanation": "A shared template and a shared typo point to one workshop, not a spontaneous demand.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-099",
+      "text": "Pebblewick jam brand 'trending' after a bought boost and a ring of reply pods",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "bought boost",
+        "reply pods"
+      ],
+      "explanation": "Trending after a bought boost and reply pods is amplification, not discovery.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-100",
+      "text": "Millbrook garden vote comments all thank 'fellow growers' and all land between 2:00 and 2:03 a.m.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "fellow growers",
+        "2:00 and 2:03"
+      ],
+      "explanation": "A three-minute window of identical thanks is a coordination window.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-101",
+      "text": "Harborfen ferry praise thread seeded by the operator's unused staff logins",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "seeded",
+        "unused staff logins"
+      ],
+      "explanation": "Seeded praise from staff logins is not independent rider opinion.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-102",
+      "text": "Coppervale 'spontaneous' mural cheer uses the same three stock photos in every post.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "spontaneous",
+        "same three stock photos"
+      ],
+      "explanation": "Spontaneous plus identical stock photos is a packaged campaign.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-103",
+      "text": "Larkspur bakery boycott hashtags peak only inside a paid boost window",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "paid boost window"
+      ],
+      "explanation": "A peak that exists only inside a paid window is amplification, not a street-level wave.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-104",
+      "text": "Pinewick trail poll 'landslide' counts 200 votes from usernames numbered trailfan001 to trailfan200.",
+      "format": "post",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "landslide",
+        "trailfan001 to trailfan200"
+      ],
+      "explanation": "Sequential numbered accounts are a manufacturing cue, not a landslide of neighbors.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-105",
+      "text": "Millbrook bridge report dismissed: author 'wears silly hats,' critic says",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "wears silly hats"
+      ],
+      "explanation": "The hat comment attacks the author and never touches the bridge measurements.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-106",
+      "text": "Ignore the Harborfen water test. The tech has a squeaky voice. Case closed.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "squeaky voice",
+        "Case closed"
+      ],
+      "explanation": "A voice is used to close a water-test question. The test numbers are never discussed.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-107",
+      "text": "Coppervale timetable critique waved off because the rider 'always complains'",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "always complains"
+      ],
+      "explanation": "Always complains attacks the rider's character instead of the timetable claim.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-108",
+      "text": "Larkspur budget sheet is wrong because the clerk is 'just a hobby baker.'",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "just a hobby baker"
+      ],
+      "explanation": "A hobby is used to dismiss a sheet. The arithmetic is not checked.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-109",
+      "text": "Pinewick soil study set aside after a column mocks the author's lunchbox",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "mocks the author's lunchbox"
+      ],
+      "explanation": "A lunchbox mock is a personal jab. The soil method is not reviewed.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-110",
+      "text": "Don't read the Redwick ferry log. The writer types with two fingers.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "types with two fingers"
+      ],
+      "explanation": "Typing style is irrelevant to whether the log times are accurate.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-111",
+      "text": "Glassmere choir pitch notes rejected: reviewer calls the coach 'too quiet to lead'",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "too quiet to lead"
+      ],
+      "explanation": "Quietness is a personality jab. The pitch notes can still be right or wrong on the music.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-112",
+      "text": "Thornwick audit is fake because the auditor once lost a board game. I remember.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "once lost a board game"
+      ],
+      "explanation": "A board-game loss is used to void an audit. Memory of a game is not an audit finding.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-113",
+      "text": "Amberlyn lantern plan mocked as 'a tall person's idea,' height cited as the rebuttal",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "tall person's idea"
+      ],
+      "explanation": "Height is offered as the rebuttal. The plan's costs and hours are skipped.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-114",
+      "text": "Nettleford pool hours post is nonsense; look at that username. Who names a kid that?",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "look at that username"
+      ],
+      "explanation": "A username is treated as proof the hours post is nonsense.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-115",
+      "text": "Quillhaven archive plea brushed aside: 'the volunteer talks too fast'",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "talks too fast"
+      ],
+      "explanation": "Speaking pace is used to brush aside an archive plea. The missing papers are not addressed.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-116",
+      "text": "Mossbarrow map is useless. The mapper still uses a flip phone. Enough said.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "flip phone",
+        "Enough said"
+      ],
+      "explanation": "A phone model is treated as enough to void a map. Enough said skips the map itself.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-117",
+      "text": "Cinderlane delay study 'cannot be serious' because the author bikes, rival blog argues",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "cannot be serious",
+        "because the author bikes"
+      ],
+      "explanation": "A travel habit is used to declare a study unserious. The delay data are not engaged.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-118",
+      "text": "Pebblewick seed list? Please. The writer misspelled 'calendula' once in 2019.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "misspelled",
+        "once in 2019"
+      ],
+      "explanation": "An old spelling slip is used to dump a current seed list.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-119",
+      "text": "Millbrook lost-cat flyer doubted because the owner 'looks tired in the photo'",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "looks tired"
+      ],
+      "explanation": "A tired look is used to doubt a flyer. The cat description is not checked.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-120",
+      "text": "Harborfen chess puzzle solution is wrong; the solver wears mismatched socks. Debate over.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "mismatched socks",
+        "Debate over"
+      ],
+      "explanation": "Socks are offered to end a puzzle debate. The moves are not replayed.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-121",
+      "text": "Coppervale bakery scale check ignored after a joke about the inspector's lunch",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "joke about the inspector's lunch"
+      ],
+      "explanation": "A lunch joke replaces a scale check. The weights are not reported.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-122",
+      "text": "Larkspur wifi map? The mapper is new in town. New people don't get a vote.",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "new in town",
+        "don't get a vote"
+      ],
+      "explanation": "Tenure in town is used to deny a map a hearing. Newness is not a measurement error.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-123",
+      "text": "Pinewick bird count waved off: counter 'hums while walking'",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "hums while walking"
+      ],
+      "explanation": "Humming is a personal habit. The count method is not discussed.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-124",
+      "text": "Redwick tram note is invalid. The rider's coat is orange. Orange coats, am I right?",
+      "format": "post",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "coat is orange"
+      ],
+      "explanation": "Coat color is treated as a reason to void a tram note.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-125",
+      "text": "Millbrook Gazette: Glowbean shipment delayed one day; shelves restock Thursday",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "This is a bounded delay with a restock day. No scare label, villain, or false choice appears.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-126",
+      "text": "Harborfen ferry ran 12 minutes late Tuesday. Next sailing left on time. Timetable is on the pier board.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A measured delay plus the next on-time sailing. The reader is pointed to a timetable.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-127",
+      "text": "Coppervale bakery lists rye on Wednesday and Friday this month",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A schedule notice. No threat, blame, or clipped quote.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-128",
+      "text": "Larkspur library wifi was down 40 minutes. Staff reset the router. Hours unchanged.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "An outage with a duration and a fix. No group is blamed.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-129",
+      "text": "Pinewick frost advisory: cover tender beds overnight, county sheet says",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A practical advisory with a source and a step. Frost is named without wipeout language.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-130",
+      "text": "Redwick pottery prize went to the Harborfen studio. Scores are posted on the hall door.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A result plus where to read the scores. No villain is named.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-131",
+      "text": "Glassmere choir rehearsal moved to Room B after the hall booking clash",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A room change with a reason. The full context is in the sentence.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-132",
+      "text": "Thornwick tap water tasted metallic Monday. The utility posted a same-day test: metals within the usual range.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A taste report is paired with a test result. The post does not jump to stockpiling.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-133",
+      "text": "Amberlyn lantern festival crowd estimate matches last year, stewards report",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A comparison with a named reporter. Normal numbers are not treated as a cover-up.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-134",
+      "text": "Nettleford free soup continues; today's pot ended at 2, next pot at 6.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The end of one pot is given with the next time. Nothing is cropped.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-135",
+      "text": "Quillhaven archive will scan maps first, then store the paper copies",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A two-step plan. Scan-then-store is not a false choice.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-136",
+      "text": "Mossbarrow power was out for 58 minutes. The utility named a transformer fault and posted the repair note.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Duration, cause, and a repair note. No baker is blamed.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-137",
+      "text": "Cinderlane ridership count paused two weeks while the counter was offline",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The data gap is stated. A pause is not spun as a collapse.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-138",
+      "text": "Pebblewick declined the grant this round because match funds were not ready. They plan to reapply in May.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A decline with a reason and a next step. Context is intact.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-139",
+      "text": "Millbrook mural committee will hear three color options at Thursday's open meeting",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Three options and a meeting. Not gold-or-whitewash.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-140",
+      "text": "Harborloaf tea review: I liked the malt note, less sure about the finish. Batch code is on the tin.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A mixed taste note with a batch code. No life-or-death claim.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-141",
+      "text": "Coppervale night market keeps Friday hours; Saturday adds a second bread stall",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Hours and a stall addition. No loyalty test.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-142",
+      "text": "Larkspur clerk quote in full: 'The bridge is fine for cars under 3 tons; heavier loads use the north road.'",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The full quote includes the weight limit. Nothing is clipped.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-143",
+      "text": "Pinewick trail stays open to bikes on weekdays; weekends are walk-only during the bird count",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A split rule with a reason. Not all-or-nothing.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-144",
+      "text": "Redwick tram bell rang twice at the depot test this morning. The operator posted the test window.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A test window is named. Two rings are not treated as a crash code.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-145",
+      "text": "Glassmere paper tickets remain; a card option starts next month for riders who want it",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Both ticket types are kept. Elders are not erased and the town is not stuck.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-146",
+      "text": "Thornwick bakery queue was long at 8 a.m. By 8:40 the second oven was on and the line cleared.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A queue with a time and a clearing. No hoard instruction.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-147",
+      "text": "Amberlyn picnic stays on; stewards will cancel only if thunder is heard",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The weather condition is in the headline. Context is not stripped.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-148",
+      "text": "Nettleford coach: Saturday practice is off because the pitch is flooded. Sunday indoor session is on.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Don't-come is explained and a replacement session is named.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-149",
+      "text": "Quillhaven review of the menu loaf is mixed; the burnt test batch is described separately",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The test batch and the menu loaf are kept apart. No word is pulled out of place.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-150",
+      "text": "Mossbarrow shop sign: closed Mondays, open 9 to 5 other days. Photo shows the full hours board.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The hours board is in frame. CLOSED is not cropped alone.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-151",
+      "text": "Cinderlane night buses run every 40 minutes after 10 p.m. this winter",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A limited night schedule. Not unlimited-or-worthless.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-152",
+      "text": "Pebblewick chess club repaired two wooden clocks and kept the rest in play.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Repair is a third option between keep and throw.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-153",
+      "text": "Millbrook seed swap asks growers to label packets; the swap itself continues",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Labeling is a middle rule. Packets and the swap are not banned.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-154",
+      "text": "Harborfen water test PDF is linked. The technician's name is on page 1; results are on page 2.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The reader is pointed to results. Voice and hats are irrelevant and unmentioned.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-155",
+      "text": "Coppervale delay study posts its method, sample of 18 weekdays, and raw times",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Method and raw times are offered. The author's bike is not the topic.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-156",
+      "text": "Larkspur wifi map updated. Anyone can mark a dead spot; new and long-time residents both did.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The map is judged by marks, not by how long someone has lived in town.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-157",
+      "text": "Pinewick bird count notes the route, start time, and two counters",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A count with method details. Humming is not used as a rebuttal.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-158",
+      "text": "Redwick tram note: the 7:10 arrived at 7:16. I wrote the times from the platform clock.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Times and a clock source. Coat color is not mentioned.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-159",
+      "text": "Glowbean reviews this week: 14 notes, mixed, posted across six days",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Reviews spread across days with mixed notes. No burst, no shared typo.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-160",
+      "text": "Nimbus Buds thread: three owners compare battery hours. Each post has a different photo and a different complaint.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Independent wording and photos. Not a copy-paste chorus.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-161",
+      "text": "Harborloaf petition lists 86 signers collected over nine days at the Saturday stall",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A slow count at a stall. No overnight jump or repeated bios.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-162",
+      "text": "Coppervale cafe poll: 41 paper ballots from Tuesday lunch, counted in public.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Paper ballots counted in public. No device fingerprint flood.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-163",
+      "text": "Larkspur app reviews arrived across the month; scores range from 2 to 5",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A spread of scores across a month. Not a 90-second five-star burst.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-164",
+      "text": "Pinewick trail poll used named resident cards. 62 voted, 11 abstained, tally posted Friday.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Named cards, abstentions, and a posted tally. Not sequential trailfan accounts.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-165",
+      "text": "Millbrook pothole list names four streets and the week crews will patch them",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Streets and a patch week. No club is blamed entirely.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-166",
+      "text": "Harborfen ferry delay log: crew shortage Tuesday, wind hold Wednesday. Both notes are signed.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Two causes, signed notes. A chess circle is not assigned the fault.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-167",
+      "text": "Coppervale hall repair will patch the roof this month and revisit a rebuild next year",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Patch now, revisit later. Not rebuild-or-abandon.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-168",
+      "text": "Larkspur night market: I like the food and I want quieter hours after 9. Both can be true.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A mixed view is stated. No either-with-or-against test.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-169",
+      "text": "Pinewick fog plan: delayed start on red-flag mornings, school otherwise open",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A delayed start is a middle option between cancel and pretend.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-170",
+      "text": "Redwick soup ran out at 1:15. The kitchen posted that the second pot starts at 5.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A sell-out with a next pot. No villain is requested.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-171",
+      "text": "Glassmere budget freeze lasts until Friday's audit close, treasurer note says",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "The freeze has an end date and a source. Context is kept.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-172",
+      "text": "Thornwick meeting cancelled in Room A and moved to Room B at the same hour. Both lines are in the email.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Cancelled and moved are both present. The forward is complete.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-173",
+      "text": "Amberlyn junior astronomers published Saturday's sky chart; picnic weather is a separate notice",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A sky chart is not blamed for rain. The picnic notice is separate.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-174",
+      "text": "Nettleford printer jam cleared after a paper-path check. No club meeting was in the room.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A mechanical check and a clear. Stamp collectors are not assigned the jam.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-175",
+      "text": "Quillhaven fountain maintenance lists leaf litter and a worn valve as likely causes",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Two likely causes. The sketch club is not named as the only one.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-176",
+      "text": "Mossbarrow night bakers posted their oven hours. The utility outage note does not mention them.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Hours and an outage note are kept separate. No on-purpose drain claim.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-177",
+      "text": "Cinderlane timetable errors traced to a copied cell in the depot sheet, audit says",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A copied cell is a checkable cause. Ferry poets are not named.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-178",
+      "text": "Pebblewick garden soil dried after four rainless days. The club watered at dusk.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "Weather and watering. Kite kids are not the end of the mystery.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-179",
+      "text": "Millbrook lost-and-found lists 19 items and a Saturday pickup window",
+      "format": "headline",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A count and a pickup window. Chess regulars are not blamed.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-180",
+      "text": "Harborfen mural paint lot number is on the tin. The conservator will test adhesion Thursday.",
+      "format": "post",
+      "techniques": [
+        "clean"
+      ],
+      "cues": [],
+      "explanation": "A lot number and a test. The choir is not blamed for fading.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-181",
+      "text": "PANIC in Millbrook: Night Gardeners blamed as Glowbean shelves 'will empty by dawn'",
+      "format": "headline",
+      "techniques": [
+        "fearmongering",
+        "scapegoating"
+      ],
+      "cues": [
+        "PANIC",
+        "blamed",
+        "empty by dawn"
+      ],
+      "explanation": "Fear language and a single blamed club arrive together. Empty-by-dawn is the scare; Night Gardeners are the scapegoat.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-182",
+      "text": "Either you back the Harborfen fare hike or you are a squeaky-voiced crank. Pick.",
+      "format": "post",
+      "techniques": [
+        "false_dichotomy",
+        "ad_hominem"
+      ],
+      "cues": [
+        "Either you back",
+        "squeaky-voiced crank",
+        "Pick"
+      ],
+      "explanation": "A two-lane choice plus a personal jab. The fare numbers are never shown.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-183",
+      "text": "Coppervale clip: 'the water is fine' — next sentence cut — recaptioned 'cover-up before the outbreak'",
+      "format": "headline",
+      "techniques": [
+        "decontextualization",
+        "fearmongering"
+      ],
+      "cues": [
+        "the water is fine",
+        "next sentence cut",
+        "outbreak"
+      ],
+      "explanation": "A clipped quote is then wrapped in outbreak language. Both the cut and the scare label matter.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "held_out"
+    },
+    {
+      "id": "md-184",
+      "text": "Thirty copy-paste posts say the Larkspur library volunteers crashed the wifi on purpose.",
+      "format": "post",
+      "techniques": [
+        "astroturfing",
+        "scapegoating"
+      ],
+      "cues": [
+        "copy-paste posts",
+        "on purpose"
+      ],
+      "explanation": "Copy-paste volume plus a blamed volunteer group. Coordination and scapegoating stack.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    }
+  ]
+}

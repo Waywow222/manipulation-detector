@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild and validate bank
+        run: |
+          python3 scripts/build_bank.py
+          python3 scripts/validate_bank.py
+      - name: Rotation dry-run
+        run: python3 scripts/rotate_weekly.py --dry-run --week 2026-W01
+      - name: Unit and smoke tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate workflow YAML
+        run: |
+          python3 -m pip install pyyaml
+          python3 - <<'PY'
+          from pathlib import Path
+          import yaml
+          files = list(Path(".github/workflows").glob("*.yml"))
+          assert files, "no workflows"
+          for path in files:
+              data = yaml.safe_load(path.read_text(encoding="utf-8"))
+              assert isinstance(data, dict) and "jobs" in data, path
+              print(f"checked {path}")
+          PY

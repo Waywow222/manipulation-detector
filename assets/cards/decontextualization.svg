@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+  <title id="t">Decontextualization cheat sheet</title>
+  <desc id="d">A clip, crop, or missing number changes the meaning.</desc>
+  <rect width="640" height="400" fill="#fffdf8"/>
+  <rect x="16" y="16" width="608" height="368" rx="18" fill="#f6f1e8" stroke="#0f5c6b" stroke-width="3"/>
+  <text x="40" y="64" font-family="Georgia, serif" font-size="28" fill="#0f5c6b">Decontextualization</text>
+  <text x="40" y="100" font-family="Georgia, serif" font-size="16" fill="#1c1917">A quote or picture is stripped of its frame.</text>
+  <text x="40" y="150" font-family="Georgia, serif" font-size="18" fill="#1c1917">Cues: clip cuts · crop hides · omits</text>
+  <text x="40" y="200" font-family="Georgia, serif" font-size="18" fill="#1c1917">Pause: What sentence or number is missing?</text>
+  <text x="40" y="236" font-family="Georgia, serif" font-size="18" fill="#1c1917">Ask: Does the full quote still say this?</text>
+  <text x="40" y="290" font-family="Georgia, serif" font-size="16" fill="#57534e">Fictional practice only. Technique, not politics.</text>
+  <text x="40" y="340" font-family="Georgia, serif" font-size="14" fill="#57534e">Manipulation Detector · booster</text>
+</svg>

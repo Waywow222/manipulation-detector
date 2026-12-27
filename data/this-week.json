@@ -1,0 +1,128 @@
+{
+  "week": "starter",
+  "item_ids": [
+    "md-001",
+    "md-002",
+    "md-003",
+    "md-004",
+    "md-005",
+    "md-006",
+    "md-007"
+  ],
+  "items": [
+    {
+      "id": "md-001",
+      "text": "PANIC IN MILLBROOK: Glowbean shortage will empty every shelf by Friday",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "PANIC",
+        "empty every shelf"
+      ],
+      "explanation": "The all-caps PANIC and the claim that every shelf will empty turn a local supply hiccup into a crisis. No numbers, timeline evidence, or named source appear.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-002",
+      "text": "If you drink Harborloaf tea this week you are gambling with your life. Wake up before it is too late!!!",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "gambling with your life",
+        "too late"
+      ],
+      "explanation": "Life-or-death language and a deadline of 'too late' push fear. The post never says what the risk is or who measured it.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-003",
+      "text": "TERROR AT THE FERRY: Coppervale crossing branded a death trap after one delayed sailing",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "TERROR",
+        "death trap"
+      ],
+      "explanation": "TERROR and death trap recast a delay as mortal danger. One delayed sailing is not evidence of a trap.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-004",
+      "text": "They are hiding the truth about Nimbus Buds. Your hearing will be gone in a month. Share before they delete this.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "hiding the truth",
+        "gone in a month",
+        "before they delete"
+      ],
+      "explanation": "A hidden-truth claim, a sudden-harm deadline, and a delete threat are classic fear hooks. No study or measurement is cited.",
+      "difficulty": "easy",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-005",
+      "text": "Larkspur parents warned: schoolyard moss could trigger a wave of mystery illness",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "warned",
+        "wave of mystery illness"
+      ],
+      "explanation": "Warned plus mystery illness invites dread without naming a pathogen, a case count, or a clinic report.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-006",
+      "text": "Don't walk Pinewick Bridge after dusk. People who did never posted again. I'm just saying.",
+      "format": "post",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "never posted again",
+        "I'm just saying"
+      ],
+      "explanation": "The post implies disappearances, then hides behind 'I'm just saying' so the fear lands without a checkable claim.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-007",
+      "text": "Redwick market 'one bad crate away' from collapse, vendor whispers",
+      "format": "headline",
+      "techniques": [
+        "fearmongering"
+      ],
+      "cues": [
+        "one bad crate away",
+        "collapse"
+      ],
+      "explanation": "Collapse language and an anonymous whisper inflate a quality complaint into an existential threat.",
+      "difficulty": "medium",
+      "fictional": true,
+      "split": "live"
+    }
+  ],
+  "held_out_remaining": 53
+}

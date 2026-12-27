@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" role="img" aria-labelledby="t d">
+  <title id="t">Manipulation Detector one-page overview</title>
+  <desc id="d">Printable overview of six techniques plus clean controls.</desc>
+  <rect width="850" height="1100" fill="#fffdf8"/>
+  <text x="40" y="60" font-family="Georgia, serif" font-size="32" fill="#0f5c6b">Manipulation Detector</text>
+  <text x="40" y="96" font-family="Georgia, serif" font-size="16" fill="#1c1917">Pause. Name the technique. Tap the cue. Do not over-flag clean notices.</text>
+  <text x="40" y="150" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Fearmongering</text>
+  <text x="40" y="176" font-family="Georgia, serif" font-size="16">Inflates risk. Cues: PANIC, too late, death trap.</text>
+  <text x="40" y="220" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Scapegoating</text>
+  <text x="40" y="246" font-family="Georgia, serif" font-size="16">Pins blame on one group. Cues: blamed entirely, solely.</text>
+  <text x="40" y="290" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">False dichotomy</text>
+  <text x="40" y="316" font-family="Georgia, serif" font-size="16">Two options as the whole menu. Cues: either/or, no middle.</text>
+  <text x="40" y="360" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Decontextualization</text>
+  <text x="40" y="386" font-family="Georgia, serif" font-size="16">Strips a quote or crop. Cues: clip cuts, omits.</text>
+  <text x="40" y="430" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Astroturfing</text>
+  <text x="40" y="456" font-family="Georgia, serif" font-size="16">Staged chorus. Cues: same typo, new accounts, paid boost.</text>
+  <text x="40" y="500" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Ad hominem</text>
+  <text x="40" y="526" font-family="Georgia, serif" font-size="16">Attacks the person. Cues: silly hats, new in town.</text>
+  <text x="40" y="570" font-family="Georgia, serif" font-size="20" fill="#0f5c6b">Clean</text>
+  <text x="40" y="596" font-family="Georgia, serif" font-size="16">Bounded facts, full quotes, mixed options. Practice not over-flagging.</text>
+  <text x="40" y="660" font-family="Georgia, serif" font-size="16" fill="#57534e">All examples are fictional. Technique, not politics.</text>
+  <text x="40" y="690" font-family="Georgia, serif" font-size="16" fill="#57534e">Print overview.html to PDF for a letter-size handout.</text>
+</svg>

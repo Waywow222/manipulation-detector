@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice · Manipulation Detector</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="practice">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <p class="brand"><a href="index.html">Manipulation Detector</a></p>
+    <nav aria-label="Primary">
+      <a href="practice.html" aria-current="page">Practice</a>
+      <a href="daily.html">Daily drill</a>
+      <a href="techniques.html">Techniques</a>
+      <a href="this-week.html">This week</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Practice</h1>
+    <p id="status" class="muted" role="status">Loading the live bank…</p>
+    <article class="card">
+      <p id="item-meta" class="kicker"></p>
+      <p id="item-text" class="item-text"></p>
+      <p class="fine">Fictional headline or post. Invented places and products only.</p>
+      <h2>1. Pick the technique</h2>
+      <div id="choices" class="choices" role="group" aria-label="Technique choices"></div>
+      <h2>2. Tap the cue word</h2>
+      <div id="tokens" class="tokens" aria-label="Words in the item"></div>
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <p class="actions"><button type="button" class="primary" id="next" hidden>Next item</button></p>
+    </article>
+  </main>
+  <footer>
+    <p>Technique, not politics. Scores are not collected.</p>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

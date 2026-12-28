@@ -1,128 +1,122 @@
 {
-  "week": "starter",
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T23:42:21Z",
   "item_ids": [
-    "md-001",
-    "md-002",
-    "md-003",
-    "md-004",
-    "md-005",
-    "md-006",
-    "md-007"
+    "md-009",
+    "md-131",
+    "md-029",
+    "md-049",
+    "md-069",
+    "md-089",
+    "md-109"
   ],
   "items": [
     {
-      "id": "md-001",
-      "text": "PANIC IN MILLBROOK: Glowbean shortage will empty every shelf by Friday",
+      "id": "md-009",
+      "text": "Quiet advisory on Thornwick pollen counts recast as 'air emergency' in forwarded clip",
       "format": "headline",
       "techniques": [
         "fearmongering"
       ],
       "cues": [
-        "PANIC",
-        "empty every shelf"
+        "air emergency"
       ],
-      "explanation": "The all-caps PANIC and the claim that every shelf will empty turn a local supply hiccup into a crisis. No numbers, timeline evidence, or named source appear.",
-      "difficulty": "easy",
+      "explanation": "A routine pollen advisory is relabeled an emergency. The mismatch between the original notice and the new label is the cue.",
+      "difficulty": "hard",
       "fictional": true,
       "split": "live"
     },
     {
-      "id": "md-002",
-      "text": "If you drink Harborloaf tea this week you are gambling with your life. Wake up before it is too late!!!",
-      "format": "post",
-      "techniques": [
-        "fearmongering"
-      ],
-      "cues": [
-        "gambling with your life",
-        "too late"
-      ],
-      "explanation": "Life-or-death language and a deadline of 'too late' push fear. The post never says what the risk is or who measured it.",
-      "difficulty": "easy",
-      "fictional": true,
-      "split": "live"
-    },
-    {
-      "id": "md-003",
-      "text": "TERROR AT THE FERRY: Coppervale crossing branded a death trap after one delayed sailing",
+      "id": "md-131",
+      "text": "Glassmere choir rehearsal moved to Room B after the hall booking clash",
       "format": "headline",
       "techniques": [
-        "fearmongering"
+        "clean"
       ],
-      "cues": [
-        "TERROR",
-        "death trap"
-      ],
-      "explanation": "TERROR and death trap recast a delay as mortal danger. One delayed sailing is not evidence of a trap.",
-      "difficulty": "easy",
+      "cues": [],
+      "explanation": "A room change with a reason. The full context is in the sentence.",
+      "difficulty": "hard",
       "fictional": true,
       "split": "live"
     },
     {
-      "id": "md-004",
-      "text": "They are hiding the truth about Nimbus Buds. Your hearing will be gone in a month. Share before they delete this.",
-      "format": "post",
-      "techniques": [
-        "fearmongering"
-      ],
-      "cues": [
-        "hiding the truth",
-        "gone in a month",
-        "before they delete"
-      ],
-      "explanation": "A hidden-truth claim, a sudden-harm deadline, and a delete threat are classic fear hooks. No study or measurement is cited.",
-      "difficulty": "easy",
-      "fictional": true,
-      "split": "live"
-    },
-    {
-      "id": "md-005",
-      "text": "Larkspur parents warned: schoolyard moss could trigger a wave of mystery illness",
+      "id": "md-029",
+      "text": "Pinewick frost damage 'starts and ends' with the weekend birdwatchers, mayor draft claims",
       "format": "headline",
       "techniques": [
-        "fearmongering"
+        "scapegoating"
       ],
       "cues": [
-        "warned",
-        "wave of mystery illness"
+        "starts and ends",
+        "birdwatchers"
       ],
-      "explanation": "Warned plus mystery illness invites dread without naming a pathogen, a case count, or a clinic report.",
-      "difficulty": "medium",
+      "explanation": "Starts and ends claims a single cause for weather damage. Birdwatchers cannot produce frost.",
+      "difficulty": "hard",
       "fictional": true,
       "split": "live"
     },
     {
-      "id": "md-006",
-      "text": "Don't walk Pinewick Bridge after dusk. People who did never posted again. I'm just saying.",
-      "format": "post",
-      "techniques": [
-        "fearmongering"
-      ],
-      "cues": [
-        "never posted again",
-        "I'm just saying"
-      ],
-      "explanation": "The post implies disappearances, then hides behind 'I'm just saying' so the fear lands without a checkable claim.",
-      "difficulty": "medium",
-      "fictional": true,
-      "split": "live"
-    },
-    {
-      "id": "md-007",
-      "text": "Redwick market 'one bad crate away' from collapse, vendor whispers",
+      "id": "md-049",
+      "text": "Pinewick trail rule drafted as 'open to all bikes or closed to every wheel'",
       "format": "headline",
       "techniques": [
-        "fearmongering"
+        "false_dichotomy"
       ],
       "cues": [
-        "one bad crate away",
-        "collapse"
+        "open to all bikes or closed"
       ],
-      "explanation": "Collapse language and an anonymous whisper inflate a quality complaint into an existential threat.",
-      "difficulty": "medium",
+      "explanation": "The draft treats access as all-or-nothing. Time windows and one-way rules are missing options.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-069",
+      "text": "Pinewick nurse note 'patients waited' goes viral without the 'four minutes' figure beside it",
+      "format": "headline",
+      "techniques": [
+        "decontextualization"
+      ],
+      "cues": [
+        "patients waited",
+        "without the"
+      ],
+      "explanation": "Waited sounds alarming until the four-minute figure is restored. The missing number is the stripped context.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-089",
+      "text": "Larkspur petition numbers jump overnight; signers list repeats the same three bios",
+      "format": "headline",
+      "techniques": [
+        "astroturfing"
+      ],
+      "cues": [
+        "jump overnight",
+        "same three bios"
+      ],
+      "explanation": "An overnight jump plus repeated bios is a coordination pattern, not a slow local signup.",
+      "difficulty": "hard",
+      "fictional": true,
+      "split": "live"
+    },
+    {
+      "id": "md-109",
+      "text": "Pinewick soil study set aside after a column mocks the author's lunchbox",
+      "format": "headline",
+      "techniques": [
+        "ad_hominem"
+      ],
+      "cues": [
+        "mocks the author's lunchbox"
+      ],
+      "explanation": "A lunchbox mock is a personal jab. The soil method is not reviewed.",
+      "difficulty": "hard",
       "fictional": true,
       "split": "live"
     }
   ],
-  "held_out_remaining": 53
+  "held_out_remaining": 46
 }

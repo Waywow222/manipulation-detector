@@ -145,7 +145,7 @@
       "explanation": "A routine pollen advisory is relabeled an emergency. The mismatch between the original notice and the new label is the cue.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-010",
@@ -456,7 +456,7 @@
       "explanation": "Starts and ends claims a single cause for weather damage. Birdwatchers cannot produce frost.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-030",
@@ -774,7 +774,7 @@
       "explanation": "The draft treats access as all-or-nothing. Time windows and one-way rules are missing options.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-050",
@@ -1087,7 +1087,7 @@
       "explanation": "Waited sounds alarming until the four-minute figure is restored. The missing number is the stripped context.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-070",
@@ -1406,7 +1406,7 @@
       "explanation": "An overnight jump plus repeated bios is a coordination pattern, not a slow local signup.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-090",
@@ -1722,7 +1722,7 @@
       "explanation": "A lunchbox mock is a personal jab. The soil method is not reviewed.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-110",
@@ -2043,7 +2043,7 @@
       "explanation": "A room change with a reason. The full context is in the sentence.",
       "difficulty": "hard",
       "fictional": true,
-      "split": "held_out"
+      "split": "live"
     },
     {
       "id": "md-132",

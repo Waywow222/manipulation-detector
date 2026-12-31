@@ -2,6 +2,7 @@
 """Move a deterministic weekly batch from held-out into the live this-week set.
 
 No network, no secrets. Dry-run prints the plan and writes nothing.
+A second run for an ISO week that already rotated is a no-op unless --force is set.
 When the held-out pool cannot fill a batch, exit 2 so the workflow can open an issue.
 """
 
@@ -17,7 +18,6 @@ ROOT = Path(__file__).resolve().parents[1]
 BANK_PATH = ROOT / "data" / "bank.json"
 THIS_WEEK_PATH = ROOT / "data" / "this-week.json"
 CHANGELOG_PATH = ROOT / "CHANGELOG.md"
-SITE_THIS_WEEK = ROOT / "site" / "this-week.html"
 BATCH_SIZE = 7
 LOW_POOL = 14
 
@@ -119,8 +119,10 @@ def _escape(text: str) -> str:
     )
 
 
-def prepend_changelog(week: str, items: list[dict], remaining: int) -> str:
-    existing = CHANGELOG_PATH.read_text(encoding="utf-8") if CHANGELOG_PATH.exists() else "# Changelog\n"
+def prepend_changelog(
+    week: str, items: list[dict], remaining: int, path: Path = CHANGELOG_PATH
+) -> str:
+    existing = path.read_text(encoding="utf-8") if path.exists() else "# Changelog\n"
     lines = [
         f"## {week}",
         "",
@@ -135,6 +137,19 @@ def prepend_changelog(week: str, items: list[dict], remaining: int) -> str:
         rest = existing[len("# Changelog") :].lstrip("\n")
         return "# Changelog\n\n" + block + rest
     return block + existing
+
+
+def already_rotated(this_week_path: Path, week: str) -> bool:
+    """True when this-week.json already records a successful rotation for week."""
+    if not this_week_path.exists():
+        return False
+    try:
+        payload = load_json(this_week_path)
+    except (OSError, ValueError):
+        return False
+    if not isinstance(payload, dict):
+        return False
+    return payload.get("week") == week
 
 
 def rotate(bank: dict, week: str, size: int = BATCH_SIZE) -> dict:
@@ -171,9 +186,23 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--week", help="ISO week label, default: current UTC week")
     parser.add_argument("--size", type=int, default=BATCH_SIZE)
     parser.add_argument("--bank", type=Path, default=BANK_PATH)
+    parser.add_argument("--this-week", type=Path, default=THIS_WEEK_PATH)
+    parser.add_argument("--changelog", type=Path, default=CHANGELOG_PATH)
+    parser.add_argument("--site-dir", type=Path, default=ROOT / "site")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="rotate again even if this ISO week already rotated",
+    )
     args = parser.parse_args(argv)
 
     week = args.week or iso_week(datetime.now(timezone.utc).date())
+    # A re-run (workflow_dispatch, "Re-run jobs" after a Pages failure, or a
+    # delayed cron) must not burn a second held-out batch or rewrite outputs.
+    if not args.force and already_rotated(args.this_week, week):
+        print(f"already rotated for {week}; nothing to do (use --force to override)")
+        return 0
+
     bank = load_json(args.bank)
     result = rotate(bank, week, args.size)
 
@@ -197,20 +226,22 @@ def main(argv: list[str] | None = None) -> int:
         "items": result["picked"],
         "held_out_remaining": result["held_remaining"],
     }
-    dump_json(THIS_WEEK_PATH, this_week)
-    CHANGELOG_PATH.write_text(
-        prepend_changelog(week, result["picked"], result["held_remaining"]),
+    dump_json(args.this_week, this_week)
+    args.changelog.write_text(
+        prepend_changelog(week, result["picked"], result["held_remaining"], args.changelog),
         encoding="utf-8",
     )
-    SITE_THIS_WEEK.write_text(
+    site_this_week_html = args.site_dir / "this-week.html"
+    site_this_week_html.parent.mkdir(parents=True, exist_ok=True)
+    site_this_week_html.write_text(
         render_this_week_html(week, result["picked"], result["held_remaining"]),
         encoding="utf-8",
     )
     # Keep the site copy of the bank in sync for the static demo.
-    site_bank = ROOT / "site" / "data" / "bank.json"
+    site_bank = args.site_dir / "data" / "bank.json"
     site_bank.parent.mkdir(parents=True, exist_ok=True)
     dump_json(site_bank, bank)
-    dump_json(ROOT / "site" / "data" / "this-week.json", this_week)
+    dump_json(args.site_dir / "data" / "this-week.json", this_week)
     print("wrote bank, this-week, changelog, and site copies")
     if result.get("low_after"):
         print("held-out pool is below the low-water mark", file=sys.stderr)

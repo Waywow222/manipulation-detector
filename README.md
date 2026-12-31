@@ -56,7 +56,7 @@ Those studies used technique-based, often fictional or nonpartisan examples. Thi
 
 ## Weekly updates
 
-A GitHub Actions workflow runs Mondays at 14:00 UTC and on `workflow_dispatch`. It moves 7 held-out examples into the live this-week set, updates the changelog, commits, and redeploys Pages. No API keys. If the held-out pool cannot fill a batch, the workflow opens an issue asking for more examples.
+A GitHub Actions workflow runs Mondays at 14:00 UTC and on `workflow_dispatch`. It moves 7 held-out examples into the live this-week set, updates the changelog, commits, and redeploys Pages. A second run in the same ISO week leaves the bank, this-week set, and changelog unchanged unless `--force` (or the workflow `force` input) is set. No API keys. If the held-out pool cannot fill a batch, the workflow opens an issue asking for more examples.
 
 GitHub Pages must be enabled with **Source: GitHub Actions**.
 

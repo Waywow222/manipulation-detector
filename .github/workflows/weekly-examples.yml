@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 14 * * 1"
   workflow_dispatch:
+    inputs:
+      force:
+        description: Rotate again even if this ISO week already rotated
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,7 +33,14 @@ jobs:
       - name: Rotate held-out examples
         id: rotate
         continue-on-error: true
-        run: python3 scripts/rotate_weekly.py
+        env:
+          FORCE_ROTATE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE_ROTATE" = "true" ]; then
+            python3 scripts/rotate_weekly.py --force
+          else
+            python3 scripts/rotate_weekly.py
+          fi
       - name: Check remaining held-out pool
         id: pool
         if: steps.rotate.outcome == 'success'
